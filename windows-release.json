@@ -1,6 +1,6 @@
 {
-  "sha256": "62d7e27a1022af746b60d12b1522d5927485c12f49d3d18757ce52cb2ac3fca6",
-  "file": "ayou-workbench-0.3.11-setup.exe",
-  "version": "0.3.11",
-  "url": "https://github.com/2275846326-art/ayou-knowledge-base-architecture/releases/download/v0.3.11/ayou-workbench-0.3.11-setup.exe"
+    "url":  "https://github.com/2275846326-art/ayou-knowledge-base-architecture/releases/download/v0.3.23/ayou-workbench-0.3.23-setup.exe",
+    "sha256":  "c361ad8c18167f5f85fa37ce95b9f2d4bab018f098a344ccd4770ecf0289dbc5",
+    "version":  "0.3.23",
+    "file":  "ayou-workbench-0.3.23-setup.exe"
 }
